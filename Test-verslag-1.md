@@ -14,7 +14,7 @@ Een belangrijk onderdeel van de eerste test was ook haar huidige situatie verken
 
 ### Verkennende vragen
 **Gebruik je ondersteunende software om iets te genereren?**
-*Captions genereren als die niet bestaan? Doof persoon ondertitels maken, je kan niet verwachten dat ze deze maken. Dus het moet dus door de
+* Captions genereren als die niet bestaan? Doof persoon ondertitels maken, je kan niet verwachten dat ze deze maken. Dus het moet dus door de
 content creator gedaan worden en niet door de video. Bestand corrigeren. Darice twitter heeft twee bedrijven voor de transcriptie. Maar AI voor NL is nog niet echt goed net als engels. dus echt nog handmatig werk..
 
 **Kun je laten zien hoe je filmpjes op YouTube kijkt?**
@@ -58,7 +58,7 @@ pixels.
 macbook en Oppo, niet iemand die flexibel is dus niet altijd macbook maar op bank / bed pakt ze de telefoon
 
 **Van welke browsers maakt zij vooral gebruik?**
-*Liefst gebruikt Darice firefox, dagelijks browser, de rest heeft ze om het te testen.
+* Liefst gebruikt Darice firefox, dagelijks browser, de rest heeft ze om het te testen.
 
 ### Eerste prototypes & testjes
 

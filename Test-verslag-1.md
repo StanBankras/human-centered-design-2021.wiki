@@ -74,7 +74,10 @@ Hiervoor hadden wij 5 verschillende testjes ontwikkelt:
 #### Hoe kleur emotie kan toevoegen in tekst
 ![kleur emotie](https://github.com/StanBankras/human-centered-design-2021/blob/master/images/test-1/color-emotion.gif?raw=true)
 
+Darice vond het toevoegen van kleur in tekst op het eerste gezicht wel een goed idee: het is ook een van de weinige manieren om het op een eenvoudige manier over te brengen. Later tijdens de tests kwam ze zelf met een, denk ik, nog belangrijker punt: de tekst van een podcast in de meeste transcripts is opgeschoond. Volgens Darice zou de tekst gewoon puur moeten blijven, ook met spreekfouten. Dat gebeurt ook echt in de podcast, dus ze vind het fijn als ze alles mee krijgt.
+
 #### Meer informatie van sprekers toevoegen zodat het wellicht beter te volgen is
+![spreker informatie](https://github.com/StanBankras/human-centered-design-2021/blob/master/images/test-1/speaker-visualization.gif?raw=true)
 
 
 #### Font size & Font family

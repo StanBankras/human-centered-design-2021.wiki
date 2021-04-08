@@ -114,3 +114,6 @@ De test verliep erg goed. Ik was onder de indruk van het tempo waarop het gespre
 * Voor Darice is het heel belangrijk dat een test een duidelijk doel heeft, waarop zij kan reageren zonder dat wij dat te veel moeten uitleggen. Dit kon beter voor de meeste tests
 
 ## Plannen voor volgende test
+1. Schetsen maken van een aantal ideeen die ik heb voor prototypes
+2. De beste ideeen uitwerken in code (simpel, maar werkend)
+3. Een test plan opstellen die ik kan uitvoeren tijdens de test: omdat communicatie met Darice het beste verloopt als je een duidelijk plan hebt

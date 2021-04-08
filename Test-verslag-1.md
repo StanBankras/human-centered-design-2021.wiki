@@ -80,6 +80,7 @@ Darice vond het toevoegen van kleur in tekst op het eerste gezicht wel een goed 
 ![spreker informatie](https://github.com/StanBankras/human-centered-design-2021/blob/master/images/test-1/speaker-visualization.gif?raw=true)
 
 
+
 #### Font size & Font family
 
 

@@ -42,7 +42,7 @@ toegepast voor jou?**
 * Damn honey, gebaseerd in AMS, feminisme, reeks over de verkiezingen met de lijsttrekkers en dit kon ze veel lezen omdat ze dit getranscript had
 
 **Waar vind je de transcripted podcasts?**
-*Vele vind ze op de websites van de podcasts zelf. want de transcript staat daar.
+* Vele vind ze op de websites van de podcasts zelf. want de transcript staat daar.
 * USA website veel verder in toegankelijk. transcript terug vinden op algemene website om de transcript te vinden.
 * Ideale wereld apple music Spotify voor een transcript. Dat is de droom weet nog niet waarom dit nog toegankelijk is. gebruikt Spotify
 * Android voor live transcript en een android feature maar werkt niet altijd.

@@ -63,6 +63,27 @@ macbook en Oppo, niet iemand die flexibel is dus niet altijd macbook maar op ban
 * Liefst gebruikt Darice firefox, dagelijks browser, de rest heeft ze om het te testen.
 
 ### Eerste prototypes & testjes
+Ik zat bij de Podcast groep, die voor Darice een betere ervaring willen ontwikkelen voor het lezen van podcast transcripts.
+Hiervoor hadden wij 5 verschillende testjes ontwikkelt:
+* Hoe kleur emotie kan toevoegen in tekst
+* Meer informatie van sprekers toevoegen zodat het wellicht beter te volgen is
+* Font size & Font family
+* Hoeveel tekst per pagina? Tekst breedte?
+* Animatie
+
+#### Hoe kleur emotie kan toevoegen in tekst
+![kleur emotie](https://github.com/StanBankras/human-centered-design-2021/blob/master/images/test-1/color-emotion.gif?raw=true)
+
+#### Meer informatie van sprekers toevoegen zodat het wellicht beter te volgen is
+
+
+#### Font size & Font family
+
+
+#### Hoeveel tekst per pagina? Tekst breedte?
+
+
+#### Animatie
 
 
 ## Wat ging goed en wat minder goed?

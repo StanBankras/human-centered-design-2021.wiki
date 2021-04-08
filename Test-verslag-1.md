@@ -13,6 +13,8 @@ Darice is een frontend developer, waar zij talen kent zoals HTML, CSS, PHP maar 
 Een belangrijk onderdeel van de eerste test was ook haar huidige situatie verkennen middels vragen. Na de vragen zijn we begonnen met onze eerste kleine prototypes/testjes. Als team vonden we het logischer om veel verschillende dingen te laten testen en zien hoe ze daar op reageerde, in plaats van een groot prototype te maken.
 
 ### Verkennende vragen
+*Deze vragen zijn gesteld als team, de notulering hiervan is gedaan door [Nathan Bommezijn](https://github.com/dewarian)*
+
 **Gebruik je ondersteunende software om iets te genereren?**
 * Captions genereren als die niet bestaan? Doof persoon ondertitels maken, je kan niet verwachten dat ze deze maken. Dus het moet dus door de
 content creator gedaan worden en niet door de video. Bestand corrigeren. Darice twitter heeft twee bedrijven voor de transcriptie. Maar AI voor NL is nog niet echt goed net als engels. dus echt nog handmatig werk..

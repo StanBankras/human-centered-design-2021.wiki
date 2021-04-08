@@ -1,0 +1,69 @@
+# Test verslag 1
+
+De eerste test met Darice was tevens de kennismaking. Eerst stelde de groep van 10 personen zich voor, vervolgens stelde Darice zich voor.
+
+## Kennismaking
+Darice is 39 jaar oud. Ze is geboren op Aruba, maar is op haar 19e naar Nederland gekomen. Ze was altijd slecht horend, maar kon toch de lessen volgen als ze voorin de klas zat met een gehoorapparaat. Toen zij daarnaast ziek werd, kreeg ze medicijnen die als bijwerking hadden dat het gehoor verder werd beschadigd: hierdoor is ze volledig doof geworden. 
+
+Ik vond het erg knap hoe ze nog steeds goed verstaanbaar kan praten. De schrijftolk typt naar haar wat wij zeggen, en Darice kan daar nog altijd verbaal op reageren.
+
+Darice is een frontend developer, waar zij talen kent zoals HTML, CSS, PHP maar ook SQL. Ze vind accessibility erg belangrijk en bemoeit zich daar ook mee in het bedrijf waar ze werkt. Ze is een voorstander van inclusive design.
+
+## Hoe ging de test?
+Een belangrijk onderdeel van de eerste test was ook haar huidige situatie verkennen middels vragen. Na de vragen zijn we begonnen met onze eerste kleine prototypes/testjes. Als team vonden we het logischer om veel verschillende dingen te laten testen en zien hoe ze daar op reageerde, in plaats van een groot prototype te maken.
+
+### Verkennende vragen
+**Gebruik je ondersteunende software om iets te genereren?**
+*Captions genereren als die niet bestaan? Doof persoon ondertitels maken, je kan niet verwachten dat ze deze maken. Dus het moet dus door de
+content creator gedaan worden en niet door de video. Bestand corrigeren. Darice twitter heeft twee bedrijven voor de transcriptie. Maar AI voor NL is nog niet echt goed net als engels. dus echt nog handmatig werk..
+
+**Kun je laten zien hoe je filmpjes op YouTube kijkt?**
+* Doet met captions of niet? Moet wel, captions zijn dan aan, anders is het gewoon niet toegankelijk.
+
+**Is er op dit moment een voorbeeld waarin closed captions wel goed worden
+toegepast voor jou?**
+* Bedrijven die al goeie captions maken voor slecht /niet horende? Bekende bedrijven zoals Netflix voor nederlandse films geen captions, producer die hiervoor zorgde maakte er geen tijd voor, dus is wel belangirjk dat TED is bv een goede voorbeeld hiervan, podcasts, allemaal hebben een transcript.
+
+**Hoe kijk je naar het nieuws of hoe lees je het? Lezen of video met ondertiteling kijken?** 
+* Leest nieuws liever, nieuws verslaving met de guardian, geen tv, covid-19 live blog van nu.nl en andere om objectief te blijven ipv subjectief, beetje skeptisch over hoe mensen het overbrengen.
+
+**Hoe komen emoties over?**
+* Het is lastig want je kan niet de tonatie horen, reddit had iets interessants, fav show: friends
+*LachTrack, fake laugh, maar ze maakte gebruik van een publiek ipv een track omdat nieuwe generatie weet niet als het voor een live public is. Als doof persoon is het ook grappig zonder de live track en dergelijke, dus de scriptie van een show / serie is belangrijk net als hoe acteurs acteren. Beetje verdiepen van horror films, de expressies zo goed en visuals zo eng zijn dat je als iemand zonder geluid ook bang van kan worden. Visual en mood is belangrijk. Veranderd van smaak als je doof wordt.
+
+**Kun je liplezen?**
+* JA, Engels, Nederland, Spaans, Papiamento 
+
+**Podcasts luister je dan?**
+* Meeste Nl podcasts hebben geen transcript, maar Vasilis heeft er een, heeft er een over UI, vele engelse hebben er wel een maar die kijkt ze niet want die zijn niet heel interessant, dus kijkt elke 1 of 2 weken.
+* Bekende schrijver heeft ene podcast met gasten die kijkt ze wel, duurt lang voor de transcript kijken als het er is. en door de traagheid duurt de transcript lang. invested in de gastspreker anders verliest ze de interesse. Ontdek dat de podcast geen transcript heeft.
+* Damn honey, gebaseerd in AMS, feminisme, reeks over de verkiezingen met de lijsttrekkers en dit kon ze veel lezen omdat ze dit getranscript had
+
+**Waar vind je de transcripted podcasts?**
+*Vele vind ze op de websites van de podcasts zelf. want de transcript staat daar.
+* USA website veel verder in toegankelijk. transcript terug vinden op algemene website om de transcript te vinden.
+* Ideale wereld apple music Spotify voor een transcript. Dat is de droom weet nog niet waarom dit nog toegankelijk is. gebruikt Spotify
+* Android voor live transcript en een android feature maar werkt niet altijd.
+  * Live transcribe
+  * Oppo reno
+* Video afspeelt zou de live transcribe afspelen werkt alleen met de google
+pixels.
+
+**Welke devices gebruik Darice?**
+* Oppo reno
+* Apple iPad
+* macbook pro
+* twee externe schermen
+* applicatie die de text streamt, verbinding is weggevallen. (persoon die transscribe)
+macbook en Oppo, niet iemand die flexibel is dus niet altijd macbook maar op bank / bed pakt ze de telefoon
+
+**Van welke browsers maakt zij vooral gebruik?**
+*Liefst gebruikt Darice firefox, dagelijks browser, de rest heeft ze om het te testen.
+
+### Eerste prototypes & testjes
+
+
+## Wat ging goed en wat minder goed?
+
+
+## Plannen voor volgende test

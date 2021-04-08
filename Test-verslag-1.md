@@ -79,18 +79,38 @@ Darice vond het toevoegen van kleur in tekst op het eerste gezicht wel een goed 
 #### Meer informatie van sprekers toevoegen zodat het wellicht beter te volgen is
 ![spreker informatie](https://github.com/StanBankras/human-centered-design-2021/blob/master/images/test-1/speaker-visualization.gif?raw=true)
 
+Dit was het onderdeel waar ik een aanname over had. In een podcast komen meerdere sprekers voor, maar het leek mij moeilijker om te volgen welke sprekers er aanwezig zijn als je de stemmen niet hoort. Daarom had ik samen met Sanne een prototype gemaakt die beide scenarios kon 'togglen'. 
 
+De reactie van Darice hierop was duidelijk: zonder plaatjes vind ik beter. Daar was ze erg snel over uit, ze wil niet continu staren naar de personen, dat heb je in een echte podcast ook niet zei ze.
 
 #### Font size & Font family
+![fontsize](https://github.com/StanBankras/human-centered-design-2021/blob/master/images/test-1/font-size.gif?raw=true)
 
+We vonden het ook interessant om te weten wat Darice een prettige font-size, line-height en lettertype vond. Daarvoor had Nathan N een prototype gemaakt waarbij Darice dit zelf kon instellen.
+
+Zij vond dit duidelijk erg leuk om te doen en stelde zelfs voor dat dit standaard bij transcripts aanwezig zou moeten zijn. Hier komt natuurlijk ook een deel van haar achtergrond terug: als frontend developer is dit natuurlijk interessant.
 
 #### Hoeveel tekst per pagina? Tekst breedte?
+![tekst per pagina](https://github.com/StanBankras/human-centered-design-2021/blob/master/images/test-1/font-width.gif?raw=true)
 
+Nathan B had gekeken naar breedte van tekst op de pagina. Darice vond de versie met 65 character het beste, maar noemde zelf een heel specifiek getal: 600px. Dit zou volgens haar de beste breedte zijn van de tekst. Ook omdat wanneer je de font-size aan zou passen, 65 characters ook weer breder zouden worden.
 
 #### Animatie
+![animatie](https://github.com/StanBankras/human-centered-design-2021/blob/master/images/test-1/animation.gif?raw=true)
 
+Bij het zien van de pagina met animatie, zag ik haar fronsen met haar wenkbrauwen: dit had geen goede indruk bij haar. Ik denk dat ze dus niet op zoek is naar een soort show, het moet duidelijk blijven.
+
+Darice noemde dat bijvoorbeeld het dikgedrukt maken of ALL CAPPS maken van een woord met nadruk al zou helpen.
 
 ## Wat ging goed en wat minder goed?
+De test verliep erg goed. Ik was onder de indruk van het tempo waarop het gesprek met Darice alsnog verliep, ondanks dat zij alles eerst naar haar getypt moet krijgen en moet lezen.
 
+**Wat ging goed?**
+* De opzet met kleine testjes was een goede manier om tot veel inzichten te komen en om Darice ook beter te leren kennen in haar omgang met het web
+* Darice was duidelijk en niet bang om een idee gelijk af te keuren, hierdoor weten wij ook waar we aan toe zijn
+* Nathan N nam de leiding in het gesprek, wat voor een goed verloop van de test zorgde
+
+**Wat ging minder goed?**
+* Voor Darice is het heel belangrijk dat een test een duidelijk doel heeft, waarop zij kan reageren zonder dat wij dat te veel moeten uitleggen. Dit kon beter voor de meeste tests
 
 ## Plannen voor volgende test

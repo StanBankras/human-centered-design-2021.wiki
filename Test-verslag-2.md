@@ -38,7 +38,7 @@ Het idee om het type stem te visualiseren viel positief bij Darice. Ik denk dat 
 * Begin met naam, overgaan naar afkorting
 * Vind het fijn als de informatie van de podcast er naast staat
 * Intro / outro tunes weergeven met gradient vind ze cool
-* Podcast informatie is super belangrijk
+* Podcast informatie is super belangerijk
 * 1 lap tekst vindt ze het meest irritant
 * Chat achtig leuker dan alleen kleur
 * Tekst wolkjes links en recht is beter, beter onderscheid
@@ -59,4 +59,7 @@ Het idee om het type stem te visualiseren viel positief bij Darice. Ik denk dat 
 * Als ik mijn test nog meer interactief had gemaakt, zou Darice daar denk ik heel goed kunnen aangeven hoe zij iets zou willen. Hier is het gevaar natuurlijk wel dat wat iemand zelf bedenkt niet altijd de beste oplossing is, omdat het gebaseerd is op wat diegene altijd al gewend is
 
 ## Plannen voor volgende test
-1. TODO
+1. Net als deze test, wil ik een aantal verschillende aspecten testen
+2. Eerst ga ik de belangrijkste onderwerpen bedenk waar ik nog meer over wil weten van Darice
+3. Ieder onderwerp ga ik in 1 versie bouwen, om vervolgens hierop meer opties van te maken. Voor Darice is dit van groot belang.
+4. Ik wil proberen om iets meer 'over the top' te ontwerpen dan dat ik nu heb gedaan, om te kijken of Darice uit haar normale patronen zou kunnen stappen

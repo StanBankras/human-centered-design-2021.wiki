@@ -63,3 +63,8 @@ Het idee om het type stem te visualiseren viel positief bij Darice. Ik denk dat 
 2. Eerst ga ik de belangrijkste onderwerpen bedenk waar ik nog meer over wil weten van Darice
 3. Ieder onderwerp ga ik in 1 versie bouwen, om vervolgens hierop meer opties van te maken. Voor Darice is dit van groot belang.
 4. Ik wil proberen om iets meer 'over the top' te ontwerpen dan dat ik nu heb gedaan, om te kijken of Darice uit haar normale patronen zou kunnen stappen
+
+### Ideeen die ik wil voorbereiden voor test 3
+* Met equalizer icoon toon van de stem aangeven
+* Podcast automatisch afspelen en met equalizer de 'geluidsgolven' visualiseren, omdat Darice zegt dit enigzins te kunnen lezen. Ik wil uitvinden hoeveel ze hiervan begrijpt
+* Tekst synchroniseren met de geluidsgolven

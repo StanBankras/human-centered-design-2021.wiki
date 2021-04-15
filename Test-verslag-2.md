@@ -2,16 +2,27 @@
 
 De tweede test hebben we individueel voorbereid. Iedereen had zijn/haar eigen site met een prototype of meerdere. In dit verslag bespreek ik  vooral mijn eigen tests, maar de tests van de anderen zijn natuurlijk even waardevol voor mijn kennis over hoe Darice dingen graag ziet of doet.
 
+## Inhoud
+* Test met mijn prototypes
+* Inzichten uit tests van anderen
+* Wat ging goed en wat ging minder goed?
+* Plannen voor volgende test
+
 ## Test met mijn prototypes
 ### Dark mode
 ![dark mode](https://github.com/StanBankras/human-centered-design-2021/blob/master/images/test-2/dark-mode.gif?raw=true)
 
 [Dit prototype is hier te zien](https://stanbankras.github.io/human-centered-design-2021/prototypes-w-2/dark-mode/)
 
+Met de dark mode test wilde ik mijn vermoeden bevestigen dat Darice erg van opties houdt. Ik had 3 opties voorbereid, waarvan 1 optie twee manieren had waarmee de dark mode beinvloed kon worden. Darice begreep het nut van dark mode bepalen op het tijdstip van de dag, maar vond de derde optie, zoals ik al vermoedde, de beste optie. Hiermee heeft ze zelf nog controle.
+
+
 ### Emotie
 ![emotie](https://github.com/StanBankras/human-centered-design-2021/blob/master/images/test-2/emotie.gif?raw=true)
 
 [Dit prototype is hier te zien](https://stanbankras.github.io/human-centered-design-2021/prototypes-w-2/emotie/)
+
+
 
 
 ### Type stem

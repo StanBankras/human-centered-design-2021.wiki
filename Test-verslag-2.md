@@ -34,16 +34,29 @@ Het idee om het type stem te visualiseren viel positief bij Darice. Ik denk dat 
 
 
 ## Inzichten uit tests van de rest
-TODO
+* Naam aan bovenkant is het beste
+* Begin met naam, overgaan naar afkorting
+* Vind het fijn als de informatie van de podcast er naast staat
+* Intro / outro tunes weergeven met gradient vind ze cool
+* Podcast informatie is super belangrijk
+* 1 lap tekst vindt ze het meest irritant
+* Chat achtig leuker dan alleen kleur
+* Tekst wolkjes links en recht is beter, beter onderscheid
+* Darice wilt graag in controle zijn en veel opties hebben
+* Houd niet van te drukke animaties
+* Wil niet te veel moeite doen om iets te begrijpen als ze bezig is de context van een film of podcast te begrijpen
+* Kleur is in principe genoeg om persoon aan te duiden
+* Personen met kleur laten staan zodat je de kleuren niet vergeet (kan irritant worden denkt ze, dus daar moet een oplossing voor komen)
 
 ## Wat ging goed en wat minder goed?
-TODO
 
 **Wat ging goed?**
-* TODO
+* Darice begreep de tests goed, ik denk mede doordat ik duidelijk de opdracht & mijn vragen bovenaan iedere test vermelde
+* Doordat ik voor iedere oplossing meerdere opties toonde, kreeg ik meer feedback dan tijdens de eerste test
 
 **Wat ging minder goed?**
-* TODO
+* Het is lastig om door te vragen aan Darice, omdat ze vaak met vrij stellige en rechtlijnige antwoorden komt. Ik zou hier de volgende keer beter mijn best voor moeten doen
+* Als ik mijn test nog meer interactief had gemaakt, zou Darice daar denk ik heel goed kunnen aangeven hoe zij iets zou willen. Hier is het gevaar natuurlijk wel dat wat iemand zelf bedenkt niet altijd de beste oplossing is, omdat het gebaseerd is op wat diegene altijd al gewend is
 
 ## Plannen voor volgende test
 1. TODO

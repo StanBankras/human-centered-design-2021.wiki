@@ -113,6 +113,13 @@ De test verliep erg goed. Ik was onder de indruk van het tempo waarop het gespre
 **Wat ging minder goed?**
 * Voor Darice is het heel belangrijk dat een test een duidelijk doel heeft, waarop zij kan reageren zonder dat wij dat te veel moeten uitleggen. Dit kon beter voor de meeste tests
 
+## Conclusies
+* Transcripts horen niet te lezen als een boek: menselijke spreekfouten zijn een feit en moeten volgens haar in een transcript verwerkt worden
+* Te veel afleiding door plaatjes van sprekers continu in beeld is niet gewenst
+* Haar gewenste letter grootte is 22px en interline 33px
+* Darice houd ervan om de pagina te beinvloeden door knoppen te klikken of sliders te verschuiven
+* 600px is volgens Darice een goede breedte voor de tekst
+
 ## Plannen voor volgende test
 1. Schetsen maken van een aantal ideeen die ik heb voor prototypes
 2. De beste ideeen uitwerken in code (simpel, maar werkend)

@@ -58,6 +58,12 @@ Het idee om het type stem te visualiseren viel positief bij Darice. Ik denk dat 
 * Het is lastig om door te vragen aan Darice, omdat ze vaak met vrij stellige en rechtlijnige antwoorden komt. Ik zou hier de volgende keer beter mijn best voor moeten doen
 * Als ik mijn test nog meer interactief had gemaakt, zou Darice daar denk ik heel goed kunnen aangeven hoe zij iets zou willen. Hier is het gevaar natuurlijk wel dat wat iemand zelf bedenkt niet altijd de beste oplossing is, omdat het gebaseerd is op wat diegene altijd al gewend is
 
+## Conclusies
+* Nogmaals bevestigt dat Darice liever te veel dan te weinig opties heeft
+* Darice is graag in controle van de interface
+* Ze vind het fijn als emotie wordt gevisualiseerd waar het ook echt plaats heeft gevonden. Het is belangrijk dat je niks zomaar toevoegt!
+* Type stem visualiseren is een goed idee: zelf noemde ze een equalizer als voorbeeld
+
 ## Plannen voor volgende test
 1. Net als deze test, wil ik een aantal verschillende aspecten testen
 2. Eerst ga ik de belangrijkste onderwerpen bedenk waar ik nog meer over wil weten van Darice

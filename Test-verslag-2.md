@@ -65,12 +65,4 @@ Het idee om het type stem te visualiseren viel positief bij Darice. Ik denk dat 
 * Type stem visualiseren is een goed idee: zelf noemde ze een equalizer als voorbeeld
 
 ## Plannen voor volgende test
-1. Net als deze test, wil ik een aantal verschillende aspecten testen
-2. Eerst ga ik de belangrijkste onderwerpen bedenk waar ik nog meer over wil weten van Darice
-3. Ieder onderwerp ga ik in 1 versie bouwen, om vervolgens hierop meer opties van te maken. Voor Darice is dit van groot belang.
-4. Ik wil proberen om iets meer 'over the top' te ontwerpen dan dat ik nu heb gedaan, om te kijken of Darice uit haar normale patronen zou kunnen stappen
-
-### Ideeen die ik wil voorbereiden voor test 3
-* Met equalizer icoon toon van de stem aangeven
-* Podcast automatisch afspelen en met equalizer de 'geluidsgolven' visualiseren, omdat Darice zegt dit enigzins te kunnen lezen. Ik wil uitvinden hoeveel ze hiervan begrijpt
-* Tekst synchroniseren met de geluidsgolven
+Ik wil proberen om iets meer 'over the top' te ontwerpen dan dat ik nu heb gedaan, om te kijken of Darice uit haar normale patronen zou kunnen stappen. Daarom ben ik van plan om een wat meer interactieve versie van een podcast te gaan maken, waarbij een equalizer wordt gebruikt om tonen in de tekst voor Darice te visualiseren. Het zal een manier zijn die zij zelf niet snel zal voorstellen, maar na twee keer testen ben ik er wel achter dat je de meeste informatie van Darice krijgt als je met onverwachte dingen komt.

@@ -42,10 +42,15 @@ Darice was denk ik verrast dat ze zelf emoties kon instellen / hoe die eruit zou
 
 **Wat ging goed?**
 * De prototypes begreep ze beide goed. Net als voorgaande weken werkte de uitleg vantevoren erg goed.
-* 
+* Ze leek enthousiast over mijn prototypes
 
 **Wat ging minder goed?**
 * De eerste test werkte niet goed in Safari, deze moest ik zelf aan haar laten zien via screenshare. Hierdoor gaat voor mijn gevoel de juiste test ervaring verloren: ik kan Darice niet zien terwijl ze bezig was. Dit was jammer.
+* Ik was een vraag vergeten te stellen, waarover ik Darice nog een mail wil sturen.
 
 ## Conclusies
-* todo
+* Darice wilt vantevoren kunnen bepalen welke emoties speciale vormgeving krijgen in een transcript
+* Links naar producten die besproken worden zijn erg belangrijk
+* Stiltes moeten weergeven worden als ze echt lang zijn (kan nog onderscheidt maken als hij heel erg lang is)
+* Audio waves tegelijkertijd met de tekst afspelen is een goede optie om meer duidelijkheid over het gesprek te weergeven
+* Content moet altijd in een keer te zien zijn: niet woord voor woord laten zien

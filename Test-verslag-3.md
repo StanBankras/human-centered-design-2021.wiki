@@ -34,6 +34,7 @@ todo
 
 **Wat ging goed?**
 * todo
+
 **Wat ging minder goed?**
 * todo
 

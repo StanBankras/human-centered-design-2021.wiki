@@ -17,12 +17,17 @@ De testpersoon heeft niet altijd gelijk door wanneer jij begint te praten. Je ku
 
 Iemand die doof is heeft heel veel aan visuele aanwijzingen. Als hij/zij een ja/nee vraag stelt, volstaat vaak knikken of schudden met het hoofd al. Dit scheelt tijd omdat er niet gewacht hoeft te worden op de typtolk.
 
+* **Onverwachte dingen testen**
+
+Houdt het vooral niet bij standaard interfaces: probeer eens uit de bocht te vliegen om te zien wat de uitersten van jouw testpersoon zijn. Bij Darice was dit belangrijk omdat zij zelf de standaarden erg goed kent, en daar uit haarzelf niet makkelijk buiten treedt.
 
 ## Don'ts
 * **Door elkaar praten of snel praten**
 
 Het werken met een typtolk werkt het beste als 1 iemand aan het woord is, die op een normaal tempo praat. De typtolk is ook maar een persoon, dus met typsnelheid moet rekening worden gehouden.
 
+### Notitie
+Er zijn niet veel don'ts te bedenken bij het testen met iemand die postlinguaal doof is. Bij Darice gingen de tests vrij eenvoudig: ze beheerst de taal goed, het duurt alleen ietsje langer omdat de typtolk jouw spraak moet omzetten in tekst.
 
 
 

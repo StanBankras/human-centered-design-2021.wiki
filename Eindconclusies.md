@@ -11,6 +11,7 @@
 * Darice is graag in controle van de interface
 * Ze vind het fijn als emotie wordt gevisualiseerd waar het ook echt plaats heeft gevonden. Het is belangrijk dat je niks zomaar toevoegt!
 * Type stem visualiseren is een goed idee: zelf noemde ze een equalizer als voorbeeld
+* 1 grote lap met tekst vindt ze niet fijn om te lezen
 
 ### [Test 3](https://github.com/StanBankras/human-centered-design-2021/wiki/Test-verslag-3)
 * Darice wilt vantevoren kunnen bepalen welke emoties speciale vormgeving krijgen in een transcript

@@ -6,17 +6,23 @@ Gedurende de drie weken waarin ik voor Darice aan de slag ben geweest met protot
 
 ## Do's
 * **Test simpel uitschrijven**
+
 Dit zorgt ervoor dat je niet een hele test hoeft uit te leggen, waardoor niet al jouw gesproken tekst via de typtolk bij je testpersoon hoeft te komen. De testpersoon kan simpelweg jouw vooraf opgezette tekst lezen en de test uitvoeren.
 
 * **Laten uitpraten**
+
 De testpersoon heeft niet altijd gelijk door wanneer jij begint te praten. Je kunt beter iets langer wachten met praten, dan dat je midden in je zin moet stoppen omdat de testpersoon nog niet klaar is met praten.
 
 * **Altijd met video testen**
+
 Iemand die doof is heeft heel veel aan visuele aanwijzingen. Als hij/zij een ja/nee vraag stelt, volstaat vaak knikken of schudden met het hoofd al. Dit scheelt tijd omdat er niet gewacht hoeft te worden op de typtolk.
 
 
 ## Don'ts
-* 
+* **Door elkaar praten of snel praten**
+
+Het werken met een typtolk werkt het beste als 1 iemand aan het woord is, die op een normaal tempo praat. De typtolk is ook maar een persoon, dus met typsnelheid moet rekening worden gehouden.
+
 
 
 

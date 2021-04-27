@@ -16,7 +16,7 @@ Darice houdt heel erg van de conventies: ze is een voorstander van inclusive des
 
 Ook ben ik erachter gekomen dat Darice erg van opties houdt. Zo ben ik erachtergekomen tijdens de laatste test dat zij graag zelf de emoties wilt instellen die zij wilt zien tijdens de podcast. Dit zou niet een standaard optie zijn, maar voor Darice is dit een toevoeging die het toch beter maakt.
 
-![emotion configure](https://github.com/StanBankras/human-centered-design-2021/blob/master/images/configure-emotions.png?raw=true)
+![emotion configure](https://github.com/StanBankras/human-centered-design-2021/blob/master/images/configure-emotion.png?raw=true)
 
 ### Prioritise identity
 *Darice moet een actieve rol spelen in het design proces. Dat betekent niet dat alleen de identiteit van Darice in het eindproduct thuishoort: ook mijn identiteit als designer mag terugkomen.* ([Bron gebruikt: Vasilis](https://exclusive-design.vasilis.nl/#prioritiseidentity))
